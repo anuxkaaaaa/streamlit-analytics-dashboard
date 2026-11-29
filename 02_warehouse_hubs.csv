@@ -1,0 +1,141 @@
+hub_id,hub_name,city,region_code,facility_type,commissioned_date,max_pallet_capacity,operational_status
+HUB-201,Bengaluru Gateway 1,BENGALURU,,Last-Mile Dispatch,2016/02/23 00:00:00,,Yes
+HUB-202,Lucknow Gateway 2,Lucknow,,Regional Sortation Hub,2015/04/06 00:00:00,-100.0,ACTIVE
+HUB-203,Pune LogiPark 3  ,Pune,REG-06,nan,2023/11/11 00:00:00,10000.0,Yes
+HUB-204,Delhi LogiPark 4,Delhi  ,REG-17,Last-Mile Dispatch,07-05-2019,0.0,
+HUB-205,Delhi Express Hub 5,Delhi,REG-10,regional sortation hub  ,2019-03-21,-100.0,Yes
+HUB-206,Bengaluru Gateway 6,bengaluru,REG-19,Cold Chain Facility,20-Aug-2018,-100.0,1
+HUB-207,Indore Express Hub 7,  Indore ,REG-04,Mega Fulfillment Center,2017/02/24 00:00:00,-100.0,0
+HUB-208,Nagpur Depot 8,Nagpur,REG-19,  Mega Fulfillment Center ,2016/12/28 00:00:00,-100.0,1
+HUB-209,,Mumbai,REG-777,Bonded Customs Warehouse,2023/04/27 00:00:00,2500.0,Yes
+HUB-210,Chennai LogiPark 10,Chennai,REG-02,REGIONAL SORTATION HUB,2015/01/29 00:00:00,,0
+HUB-211,Ahmedabad Depot 11,Ahmedabad  ,REG-04,Regional Sortation Hub,10-30-2017,25000.0,ACTIVE
+HUB-212,Pune Gateway 12,Pune,REG-19,Cold Chain Facility,2020-11-27,5000.0,
+HUB-213,Chennai Gateway 13,Chennai  ,REG-15,Mega Fulfillment Center,18-Jul-2017,10000.0,ACTIVE
+HUB-214,Kolkata Gateway 14,KOLKATA,REG-14,Bonded Customs Warehouse,16/09/2023,5000.0,Yes
+HUB-215,Mumbai Express Hub 15,mumbai,REG-12,Mega Fulfillment Center,02/08/2023,0.0,
+HUB-216,Lucknow Depot 16,Lucknow,REG-08,last-mile dispatch,01/09/2018,5000.0,1
+HUB-217,Kolkata Depot 17,Kolkata,REG-02,Mega Fulfillment Center,30/08/2017,10000.0,
+HUB-218,Hyderabad Terminal 18,Hyderabad,REG-14,Cold Chain Facility,2019-08-28,10000.0,Closed
+HUB-219,Chennai Terminal 19,Chennai,REG-02,Last-Mile Dispatch,2017-07-18,2500.0,Yes
+HUB-220,Surat Terminal 20,Surat,REG-19,Cold Chain Facility,17/02/2017,,1
+HUB-221,Surat LogiPark 21,SURAT,REG-11,Mega Fulfillment Center,25-Oct-2020,5000.0,1
+HUB-222,bengaluru terminal 22,Bengaluru,REG-13,Regional Sortation Hub,05-11-2015,,0
+HUB-223,Ahmedabad LogiPark 23,Ahmedabad,REG-19,Cold Chain Facility,2018-09-15,-100.0,Active
+HUB-224,Hyderabad Depot 24,Hyderabad,REG-03,N/A,07/06/2016,25000.0,Maintenance
+HUB-225,HYDERABAD GATEWAY 25,Hyderabad,REG-17,Last-Mile Dispatch  ,07-22-2020,25000.0,1
+HUB-226,Mumbai Terminal 26,  Mumbai ,REG-15,Cold Chain Facility,26-Aug-2023,25000.0,ACTIVE
+HUB-227,Kolkata Express Hub 27,Kolkata,REG-06,Bonded Customs Warehouse  ,2021/10/20 00:00:00,0.0,ACTIVE
+HUB-228,Guwahati Depot 28,Guwahati,REG-05,Last-Mile Dispatch,26/08/2020,10000.0,1
+HUB-229,Lucknow Gateway 29,Lucknow  ,REG-01,Mega Fulfillment Center,11-06-2016,10000.0,Active
+HUB-230,Hyderabad Gateway 30,hyderabad,REG-04,Last-Mile Dispatch,11-30-2018,0.0,1
+HUB-231,Guwahati Gateway 31,Guwahati,REG-16,Last-Mile Dispatch,02-May-2016,,Active
+HUB-232,Ahmedabad LogiPark 32,Ahmedabad,REG-17,Last-Mile Dispatch,2015/06/08 00:00:00,,Yes
+HUB-233,Coimbatore Gateway 33,Coimbatore,REG-03,N/A,10/03/2019,5000.0,Closed
+HUB-234,Chennai Express Hub 34,Chennai,REG-09,Last-Mile Dispatch,2021/11/28 00:00:00,,
+HUB-235,Indore Gateway 35,Indore  ,REG-18,Last-Mile Dispatch,16-Jan-2016,5000.0,Active
+HUB-236,Guwahati Depot 36  ,Guwahati,REG-04,  Last-Mile Dispatch ,2015-02-21,5000.0,1
+HUB-237,Ahmedabad Express Hub 37,  ahmedabad ,REG-19,Cold Chain Facility,2024-04-13,-100.0,
+HUB-238,Chennai Express Hub 38,Chennai,REG-08,Cold Chain Facility,2016-12-30,5000.0,1
+HUB-239,Lucknow Gateway 39,NULL,REG-17,Last-Mile Dispatch,2016-03-24,0.0,Yes
+HUB-240,Coimbatore Gateway 40,Coimbatore,REG-04,Bonded Customs Warehouse,24/01/2022,25000.0,Active
+HUB-241,surat terminal 41,Surat,REG-02,Regional Sortation Hub,05-28-2020,0.0,
+HUB-242,Ahmedabad Terminal 42,Ahmedabad,,Cold Chain Facility,2015/09/22 00:00:00,,ACTIVE
+HUB-243,Pune Express Hub 43,PUNE,REG-16,Cold Chain Facility,28/04/2020,-100.0,Maintenance
+HUB-244,Delhi Terminal 44,Delhi,,Mega Fulfillment Center,2016/05/20 00:00:00,0.0,Maintenance
+HUB-245,Kolkata Depot 45,  Kolkata ,REG-02,Cold Chain Facility,04-15-2022,5000.0,Closed
+HUB-246,Surat Depot 46,  Surat ,REG-06,last-mile dispatch,02-Jul-2018,0.0,1
+HUB-247,Coimbatore Terminal 47,Coimbatore,REG-04,REGIONAL SORTATION HUB,2022-01-13,2500.0,Active
+HUB-248,Hyderabad LogiPark 48,Hyderabad,REG-16,Regional Sortation Hub,04-23-2017,5000.0,
+HUB-249,Mumbai Express Hub 49,Mumbai,REG-18,Bonded Customs Warehouse,01/06/2021,2500.0,ACTIVE
+HUB-250,  KOLKATA EXPRESS HUB 50 ,Kolkata,REG-08,Regional Sortation Hub,2021-03-07,0.0,0
+HUB-251,Surat LogiPark 51,Surat,REG-03,bonded customs warehouse,2022-10-02,-100.0,
+HUB-252,Hyderabad Express Hub 52  ,Hyderabad,REG-11,Regional Sortation Hub,2024/04/22 00:00:00,5000.0,
+HUB-253,  Pune LogiPark 53 ,pune,REG-16,Last-Mile Dispatch,2015-12-24,-100.0,
+HUB-254,Pune Depot 54,PUNE,REG-16,Last-Mile Dispatch,14-Sep-2022,10000.0,ACTIVE
+HUB-255,Nagpur Gateway 55,Nagpur,REG-08,Bonded Customs Warehouse,2024/05/13 00:00:00,-100.0,Maintenance
+HUB-256,Indore LogiPark 56,Indore,REG-05,Regional Sortation Hub,14-May-2021,10000.0,Maintenance
+HUB-257,Coimbatore Depot 57,Coimbatore,REG-08,Mega Fulfillment Center,23/01/2017,0.0,
+HUB-258,Hyderabad Depot 58,Hyderabad,REG-05,Regional Sortation Hub,2022/03/01 00:00:00,,Maintenance
+HUB-259,Surat Gateway 59,Surat,REG-06,Regional Sortation Hub,17-Jan-2015,0.0,
+HUB-260,Jaipur Express Hub 60,Jaipur,REG-12,Last-Mile Dispatch,2015-09-24,5000.0,
+HUB-261,SURAT TERMINAL 61,Surat,REG-17,Bonded Customs Warehouse,02-26-2024,2500.0,ACTIVE
+HUB-262,  Bengaluru Gateway 62 ,Bengaluru,REG-12,Regional Sortation Hub,25/04/2019,5000.0,1
+HUB-263,Delhi Express Hub 63,N/A,REG-12,Cold Chain Facility,17/03/2022,10000.0,Active
+HUB-264,Delhi Express Hub 64,Delhi,REG-03,Last-Mile Dispatch,03-03-2024,2500.0,Maintenance
+HUB-265,Indore Terminal 65  ,Indore,REG-13,Last-Mile Dispatch,30-Dec-2016,10000.0,Closed
+HUB-266,Jaipur LogiPark 66  ,jaipur,REG-19,Mega Fulfillment Center  ,2023-09-02,-100.0,Maintenance
+HUB-267,Jaipur Express Hub 67,  jaipur ,REG-07,Bonded Customs Warehouse,2020/03/24 00:00:00,10000.0,Yes
+HUB-268,Guwahati Express Hub 68  ,Guwahati,REG-17,Cold Chain Facility,11-Dec-2019,2500.0,
+HUB-269,Kolkata Express Hub 69,Kolkata,,Last-Mile Dispatch,2024/01/16 00:00:00,0.0,Active
+HUB-270,Delhi Gateway 70,delhi,REG-12,Bonded Customs Warehouse,2019/09/24 00:00:00,2500.0,
+HUB-271,Ahmedabad Gateway 71,Ahmedabad,REG-08,cold chain facility,28-Jun-2017,,0
+HUB-272,Pune Terminal 72,Pune,REG-01,LAST-MILE DISPATCH,19/07/2016,25000.0,
+HUB-273,Nagpur Gateway 73,nagpur,REG-03,Mega Fulfillment Center,2017/10/26 00:00:00,,1
+HUB-274,  Mumbai Depot 74 ,Mumbai,REG-15,COLD CHAIN FACILITY,04-Feb-2022,0.0,Active
+HUB-275,Hyderabad Terminal 75,Hyderabad,REG-06,MEGA FULFILLMENT CENTER,2021-05-17,2500.0,1
+HUB-276,Hyderabad Depot 76,Hyderabad,REG-02,Last-Mile Dispatch,26/07/2015,,Maintenance
+HUB-277,DELHI EXPRESS HUB 77,Delhi,REG-15,Last-Mile Dispatch,2023-05-03,,Maintenance
+HUB-278,Ahmedabad Terminal 78,Ahmedabad  ,REG-12,Mega Fulfillment Center,02-02-2015,5000.0,Closed
+HUB-279,Guwahati Express Hub 79,Guwahati,REG-16,Mega Fulfillment Center,04/09/2020,-100.0,1
+HUB-280,  Pune Gateway 80 ,Pune,REG-12,Bonded Customs Warehouse,2022/11/24 00:00:00,25000.0,ACTIVE
+HUB-281,Indore Express Hub 81,Indore,REG-15,Regional Sortation Hub,07-14-2018,0.0,Closed
+HUB-282,Indore Terminal 82,Indore,REG-15,  Bonded Customs Warehouse ,16-Nov-2016,,ACTIVE
+HUB-283,Lucknow Terminal 83,Lucknow  ,REG-03,Cold Chain Facility,08/08/2015,-100.0,
+HUB-284,  Hyderabad Gateway 84 ,Hyderabad,REG-11,Last-Mile Dispatch,2016-06-03,25000.0,Active
+HUB-285,Pune Gateway 85  ,Pune,REG-10,Mega Fulfillment Center,03/12/2022,25000.0,Active
+HUB-286,Guwahati Gateway 86,Guwahati,REG-15,Regional Sortation Hub,09-10-2021,25000.0,Maintenance
+HUB-287,Indore Express Hub 87  ,  Indore ,REG-777,Last-Mile Dispatch,2021/02/15 00:00:00,0.0,Active
+HUB-288,Nagpur Gateway 88,Nagpur,REG-17,Regional Sortation Hub,2022/09/16 00:00:00,25000.0,Closed
+HUB-289,Bengaluru Gateway 89,Bengaluru,REG-08,Mega Fulfillment Center,29/09/2022,2500.0,Closed
+HUB-290,Pune Depot 90,Pune,REG-15,Regional Sortation Hub,07-08-2019,25000.0,1
+HUB-291,Mumbai Express Hub 91  ,Mumbai,REG-09,  Cold Chain Facility ,01-Feb-2024,10000.0,1
+HUB-292,Delhi Depot 92,Delhi,REG-04,  Mega Fulfillment Center ,13/10/2017,0.0,Yes
+HUB-293,COIMBATORE GATEWAY 93,coimbatore,REG-08,Cold Chain Facility,2017-04-13,0.0,1
+HUB-294,Indore Depot 94,Indore,REG-16,  Mega Fulfillment Center ,Invalid Date,0.0,Closed
+HUB-295,Delhi Depot 95,Delhi,REG-02,Cold Chain Facility,2020/05/16 00:00:00,2500.0,Active
+HUB-296,Bengaluru Gateway 96,Bengaluru,REG-09,Regional Sortation Hub,05/02/2022,-100.0,Closed
+HUB-297,Delhi LogiPark 97,  Delhi ,REG-08,Bonded Customs Warehouse  ,2018-03-16,10000.0,Yes
+HUB-298,Coimbatore Express Hub 98,  Coimbatore ,REG-12,Regional Sortation Hub  ,2019-09-17,-100.0,Yes
+HUB-299,Lucknow Express Hub 99,lucknow,REG-19,Last-Mile Dispatch,2019/11/18 00:00:00,,1
+HUB-300,Ahmedabad Gateway 100,  Ahmedabad ,REG-06,Mega Fulfillment Center,07-Jun-2019,0.0,ACTIVE
+HUB-301,Delhi Express Hub 101,Delhi,REG-19,Bonded Customs Warehouse  ,12-22-2023,-100.0,
+HUB-302,Mumbai Depot 102,Mumbai,REG-04,Last-Mile Dispatch,07/10/2021,2500.0,ACTIVE
+HUB-303,ahmedabad depot 103  ,AHMEDABAD,REG-777,  Bonded Customs Warehouse ,03-29-2024,10000.0,Yes
+HUB-304,Surat Gateway 104,Surat,REG-17,mega fulfillment center,24-Sep-2019,2500.0,1
+HUB-305,Nagpur Gateway 105,Nagpur,REG-777,Mega Fulfillment Center,2021-02-18,,Yes
+HUB-306,Surat Gateway 106,Surat,REG-08,Bonded Customs Warehouse,2022-07-03,10000.0,0
+HUB-307,MUMBAI LOGIPARK 107,Mumbai,REG-777,Mega Fulfillment Center,10-23-2019,-100.0,Active
+HUB-308,Guwahati Express Hub 108,GUWAHATI,REG-19,N/A,2016-06-01,0.0,Active
+HUB-309,Kolkata Express Hub 109,Kolkata  ,REG-16,MEGA FULFILLMENT CENTER  ,2021/09/09 00:00:00,25000.0,Closed
+HUB-310,Mumbai Terminal 110,Mumbai,REG-06,Cold Chain Facility,2015/11/08 00:00:00,0.0,1
+HUB-311,Jaipur LogiPark 111,Jaipur,REG-13,Bonded Customs Warehouse,2016/04/20 00:00:00,2500.0,
+HUB-312,  Coimbatore LogiPark 112 ,coimbatore,REG-15,Regional Sortation Hub,23/12/2017,0.0,Closed
+HUB-313,  Jaipur Terminal 113 ,Jaipur,REG-14,mega fulfillment center,27-Nov-2019,0.0,Active
+HUB-314,PUNE GATEWAY 114,Pune,REG-08,Last-Mile Dispatch,2018-05-24,5000.0,0
+HUB-315,Kolkata Gateway 115,Kolkata,REG-03,Bonded Customs Warehouse,12-19-2015,,Active
+HUB-316,Delhi LogiPark 116,Delhi,REG-17,MEGA FULFILLMENT CENTER,2016/05/30 00:00:00,0.0,1
+HUB-317,Nagpur Gateway 117,Nagpur,REG-777,REGIONAL SORTATION HUB,2023-03-02,10000.0,Yes
+HUB-318,CHENNAI LOGIPARK 118,Chennai,REG-10,Last-Mile Dispatch,19/07/2022,,0
+HUB-319,Guwahati LogiPark 119,Guwahati,REG-02,Mega Fulfillment Center,10/07/2024,25000.0,0
+HUB-320,Coimbatore Express Hub 120,Coimbatore,REG-08,  Regional Sortation Hub ,2022-04-03,10000.0,Closed
+HUB-321,Indore Gateway 121,Indore,REG-07,Mega Fulfillment Center,24-Mar-2018,5000.0,0
+HUB-322,chennai gateway 122,CHENNAI,REG-18,Mega Fulfillment Center,2018-01-25,,1
+HUB-323,Chennai Gateway 123,Chennai,REG-01,Cold Chain Facility,10-Sep-2017,2500.0,1
+HUB-324,Jaipur Depot 124,Jaipur  ,REG-05,Last-Mile Dispatch,22-Oct-2017,25000.0,ACTIVE
+HUB-325,Surat Terminal 125,Surat,,Mega Fulfillment Center,2022/01/14 00:00:00,5000.0,1
+HUB-326,Mumbai Express Hub 126,Mumbai,REG-06,Last-Mile Dispatch,03-Mar-2022,2500.0,Closed
+HUB-327,  Guwahati Terminal 127 ,Guwahati,REG-19,Bonded Customs Warehouse,2021/07/24 00:00:00,2500.0,Maintenance
+HUB-328,Guwahati LogiPark 128,Guwahati,REG-10,Last-Mile Dispatch,15-Apr-2021,10000.0,Maintenance
+HUB-329,Hyderabad LogiPark 129,Hyderabad,REG-02,Last-Mile Dispatch,11-17-2023,5000.0,Closed
+HUB-330,Bengaluru Depot 130,bengaluru,REG-02,Mega Fulfillment Center,21/02/2021,,
+HUB-331,Guwahati Terminal 131,Guwahati,REG-15,Mega Fulfillment Center,21/05/2019,2500.0,ACTIVE
+HUB-332,Coimbatore Terminal 132,Coimbatore,REG-01,Cold Chain Facility,2015-12-08,-100.0,0
+HUB-333,Lucknow Express Hub 133,Lucknow,REG-10,Mega Fulfillment Center,2015-10-03,10000.0,Active
+HUB-334,Bengaluru Depot 134,  Bengaluru ,,LAST-MILE DISPATCH,2022/07/20 00:00:00,0.0,1
+HUB-335,Lucknow Depot 135,Lucknow,REG-17,Regional Sortation Hub,13/01/2017,5000.0,0
+HUB-285,PUNE GATEWAY 85   ,Pune,REG-10,Mega Fulfillment Center,03/12/2022,25000.0,Active
+HUB-310,MUMBAI TERMINAL 110 ,Mumbai,REG-06,Cold Chain Facility,2015/11/08 00:00:00,0.0,1
+HUB-305,NAGPUR GATEWAY 105 ,Nagpur,REG-777,Mega Fulfillment Center,2021-02-18,,Yes
+HUB-214,KOLKATA GATEWAY 14 ,KOLKATA,REG-14,Bonded Customs Warehouse,16/09/2023,5000.0,Yes
+HUB-331,GUWAHATI TERMINAL 131 ,Guwahati,REG-15,Mega Fulfillment Center,21/05/2019,2500.0,ACTIVE
