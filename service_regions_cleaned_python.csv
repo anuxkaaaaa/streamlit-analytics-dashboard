@@ -1,0 +1,23 @@
+region_code,corridor_name,territory_label,operations_director
+REG-01,North Corridor,Delhi-NCR Hub Cluster,Vikramaditya Sen
+REG-02,North Corridor,Punjab & Himachal,Harpreet Gill
+REG-03,North Corridor,Uttar Pradesh East,Rakesh Tripathi
+REG-04,West Corridor,Mumbai & Konkan,Siddharth Kulkarni
+REG-05,West Corridor,Gujarat Industrial Belt,Nidhi Shah
+REG-06,West Corridor,Rajasthan Freight Zone,Mahendra Singh
+REG-07,South Corridor,Bengaluru Tech Corridor,Prashanth Hegde
+REG-08,South Corridor,Chennai Port Zone,Kavitha Subramanian
+REG-09,South Corridor,Hyderabad Deccan Hub,Venkatesh Naidu
+REG-10,South Corridor,Kochi Maritime Zone,Mathew Kurian
+REG-11,East Corridor,Kolkata & Haldia,Subrata Banerjee
+REG-12,East Corridor,Odisha Mining & Port,Sangram Patnaik
+REG-13,East Corridor,Bihar & Jharkhand,Abhishek Sinha
+REG-14,Central Corridor,Nagpur Zero-Mile Hub,Shilpa Deshpande
+REG-15,Central Corridor,Indore & Bhopal,Tarun Chaturvedi
+REG-16,North-East,Guwahati Gateway,Pranjal Barua
+REG-17,North-East,Tripura & Silchar,Debjani Roy
+REG-18,Cross-Border,Indo-Nepal Transit,Binod Adhikari
+REG-19,Cross-Border,Indo-Bangladesh Transit,Tanvir Ahmed
+REG-20,North Corridor,Uttarakhand Hills,Pankaj Rawat
+REG-21,West Corridor,Goa Coastal,
+REG-99,Unassigned,Unknown,
