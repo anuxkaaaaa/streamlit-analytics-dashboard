@@ -1,0 +1,181 @@
+carrier_id,carrier_name,transport_mode,contract_tier,sla_transit_days,benchmark_otd_pct,support_email
+CAR-301,VRL Logistics 1,Part Truckload (PTL),,7.0,82.5,ops1@carrier1.in
+CAR-302,delhivery logistics 2,Hyperlocal Bike,Spot,2.0,95%,ops2@carrier2.in
+CAR-303,Delhivery Logistics 3,Part Truckload (PTL),,2.0,95%,ops3@carrier3.in
+CAR-304,VRL LOGISTICS 4,Hyperlocal Bike,GOLD ,7.0,,ops4@carrier4.in
+CAR-305,TCI Logistics 5,Surface Express,,,115.0,ops5@carrier5.in
+CAR-306,Apex Logistics 6,Hyperlocal Bike,GOLD ,1.0,95%,ops6@carrier6.in
+CAR-307,  VRL Logistics 7 ,AIR CARGO,Spot,-1.0,,invalid_email
+CAR-308,BLUEDART LOGISTICS 8,Hyperlocal Bike,Spot,3.0,,ops8@carrier8.in
+CAR-309,Swift Logistics 9,air cargo,Spot,7.0,-5.0,ops9@carrier9.in
+CAR-310,DELHIVERY LOGISTICS 10,Part Truckload (PTL)  ,Platinum,3.0,115.0,none
+CAR-311,Gati Logistics 11,Rail Freight,Silver,2.0,87.5,ops11@carrier11.in
+CAR-312,Gati Logistics 12,  Heavy Trucking (FTL) ,Spot,,,ops12@carrier12.in
+CAR-313,Swift Logistics 13,Heavy Trucking (FTL),Platinum,2.0,-5.0,ops13@carrier13.in
+CAR-314,BlueDart Logistics 14,Heavy Trucking (FTL),GOLD ,-1.0,95%,ops14@carrier14.in
+CAR-315,TCI Logistics 15,Part Truckload (PTL),GOLD ,5.0,,ops15@carrier15.in
+CAR-316,Safexpress Logistics 16,HYPERLOCAL BIKE,Platinum,-1.0,95%,ops16@carrier16.in
+CAR-317,Gati Logistics 17,PART TRUCKLOAD (PTL),GOLD ,5.0,115.0,ops17@carrier17.in
+CAR-318,VRL Logistics 18,rail freight,Platinum,3.0,82.5,ops18@carrier18.in
+CAR-319,Safexpress Logistics 19,Rail Freight,Gold,1.0,,ops19@carrier19.in
+CAR-320,gati logistics 20,Surface Express,Gold,5.0,95%,ops20@carrier20.in
+CAR-321,TCI LOGISTICS 21,part truckload (ptl),Platinum,99.0,95%,ops21@carrier21.in
+CAR-322,Safexpress Logistics 22,Air Cargo,Spot,-1.0,-5.0,ops22@carrier22.in
+CAR-323,TCI Logistics 23,hyperlocal bike,Platinum,7.0,95%,ops23@carrier23.in
+CAR-324,  BlueDart Logistics 24 ,Surface Express,Gold,5.0,95%,ops24@carrier24.in
+CAR-325,Delhivery Logistics 25,Air Cargo,Platinum,,,ops25@carrier25.in
+CAR-326,Delhivery Logistics 26,Part Truckload (PTL),Platinum,,-5.0,ops26@carrier26.in
+CAR-327,Apex Logistics 27,Surface Express,GOLD ,5.0,115.0,ops27@carrier27.in
+CAR-328,Gati Logistics 28,Part Truckload (PTL),,3.0,86.9,ops28@carrier28.in
+CAR-329,Gati Logistics 29,Rail Freight,Silver,3.0,91.0,ops29@carrier29.in
+CAR-330,Delhivery Logistics 30,Rail Freight,Gold,7.0,-5.0,ops30@carrier30.in
+CAR-331,Delhivery Logistics 31,Rail Freight,Gold,7.0,95%,ops31@carrier31.in
+CAR-332,Swift Logistics 32,Rail Freight,Gold,1.0,84.8,ops32@carrier32.in
+CAR-333,TCI Logistics 33,Rail Freight  ,GOLD ,7.0,115.0,ops33@carrier33.in
+CAR-334,Swift Logistics 34,Heavy Trucking (FTL),Silver,2.0,,ops34@carrier34.in
+CAR-335,TCI Logistics 35,SURFACE EXPRESS,GOLD ,-1.0,-5.0,
+CAR-336,safexpress logistics 36,Rail Freight,Platinum,-1.0,-5.0,ops36@carrier36.in
+CAR-337,BlueDart Logistics 37,Heavy Trucking (FTL),Spot,99.0,95%,ops37@carrier37.in
+CAR-338,Delhivery Logistics 38,Surface Express,Gold,,-5.0,ops38@carrier38.in
+CAR-339,Delhivery Logistics 39,Hyperlocal Bike,Platinum,5.0,,ops39@carrier39.in
+CAR-340,Safexpress Logistics 40,air cargo,Platinum,7.0,85.0,ops40@carrier40.in
+CAR-341,SWIFT LOGISTICS 41,Hyperlocal Bike,Platinum,1.0,,ops41@carrier41.in
+CAR-342,BlueDart Logistics 42,Part Truckload (PTL),Platinum,99.0,-5.0,ops42@carrier42.in
+CAR-343,Swift Logistics 43,Heavy Trucking (FTL),Platinum,-1.0,95%,ops43@carrier43.in
+CAR-344,Swift Logistics 44,Part Truckload (PTL),Platinum,,115.0,ops44@carrier44.in
+CAR-345,Swift Logistics 45,Heavy Trucking (FTL),Spot,-1.0,-5.0,ops45@carrier45.in
+CAR-346,vrl logistics 46,Hyperlocal Bike,Gold,1.0,-5.0,ops46@carrier46.in
+CAR-347,BlueDart Logistics 47,Heavy Trucking (FTL),GOLD ,-1.0,115.0,invalid_email
+CAR-348,Delhivery Logistics 48,Air Cargo,GOLD ,5.0,115.0,ops48@carrier48.in
+CAR-349,Apex Logistics 49  ,Hyperlocal Bike,,1.0,115.0,
+CAR-350,VRL Logistics 50,Hyperlocal Bike,Gold,2.0,84.8,ops50@carrier50.in
+CAR-351,TCI Logistics 51,Rail Freight,,7.0,115.0,ops51@carrier51.in
+CAR-352,BlueDart Logistics 52,Surface Express,Spot,99.0,-5.0,ops52@carrier52.in
+CAR-353,VRL Logistics 53,Air Cargo,Platinum,-1.0,89.9,ops53@carrier53.in
+CAR-354,SAFEXPRESS LOGISTICS 54,Air Cargo,Spot,1.0,115.0,ops54@carrier54.in
+CAR-355,VRL Logistics 55,Part Truckload (PTL),,,95%,ops55@carrier55.in
+CAR-356,BlueDart Logistics 56,Heavy Trucking (FTL),Spot,1.0,95%,ops56@carrier56.in
+CAR-357,VRL Logistics 57,Rail Freight,Platinum,2.0,-5.0,ops57@carrier57.in
+CAR-358,  VRL Logistics 58 ,Surface Express,Spot,7.0,95%,ops58@carrier58.in
+CAR-359,BlueDart Logistics 59,Hyperlocal Bike,Gold,1.0,95%,ops59@carrier59.in
+CAR-360,Safexpress Logistics 60,Heavy Trucking (FTL),Silver,3.0,115.0,ops60@carrier60.in
+CAR-361,TCI Logistics 61,Surface Express,Spot,1.0,115.0,ops61@carrier61.in
+CAR-362,VRL Logistics 62,Rail Freight,Spot,1.0,95%,ops62@carrier62.in
+CAR-363,VRL Logistics 63,part truckload (ptl),,7.0,95%,ops63@carrier63.in
+CAR-364,Safexpress Logistics 64,Part Truckload (PTL),Gold,7.0,,ops64@carrier64.in
+CAR-365,  Apex Logistics 65 ,HEAVY TRUCKING (FTL),GOLD ,7.0,,ops65@carrier65.in
+CAR-366,Gati Logistics 66,Air Cargo,Silver,-1.0,,ops66@carrier66.in
+CAR-367,TCI Logistics 67,Heavy Trucking (Ftl),,3.0,87.0,ops67@carrier67.in
+CAR-368,Safexpress Logistics 68,Heavy Trucking (FTL)  ,Gold,1.0,115.0,ops68@carrier68.in
+CAR-369,  gati logistics 69 ,Part Truckload (PTL),GOLD ,99.0,95%,ops69@carrier69.in
+CAR-370,TCI Logistics 70,Surface Express  ,Platinum,1.0,82.1,none
+CAR-371,TCI Logistics 71,Hyperlocal Bike,Spot,99.0,95%,ops71@carrier71.in
+CAR-372,safexpress logistics 72,Part Truckload (PTL),Platinum,1.0,92.2,ops72@carrier72.in
+CAR-373,VRL Logistics 73,HYPERLOCAL BIKE,Platinum,-1.0,,ops73@carrier73.in
+CAR-374,Safexpress Logistics 74,Surface Express,GOLD ,7.0,-5.0,ops74@carrier74.in
+CAR-375,Swift Logistics 75,Rail Freight,GOLD ,1.0,94.1,ops75@carrier75.in
+CAR-376,VRL Logistics 76,  Air Cargo ,Gold,2.0,,ops76@carrier76.in
+CAR-377,TCI Logistics 77,Surface Express,Spot,5.0,-5.0,ops77@carrier77.in
+CAR-378,Apex Logistics 78,PART TRUCKLOAD (PTL),,3.0,115.0,ops78@carrier78.in
+CAR-379,VRL Logistics 79,Rail Freight,Silver,-1.0,95%,ops79@carrier79.in
+CAR-380,BlueDart Logistics 80,Air Cargo,,99.0,95.0,ops80@carrier80.in
+CAR-381,Delhivery Logistics 81,Hyperlocal Bike,GOLD ,7.0,93.5,ops81@carrier81.in
+CAR-382,Safexpress Logistics 82,Hyperlocal Bike,GOLD ,5.0,115.0,ops82@carrier82.in
+CAR-383,VRL Logistics 83,  Surface Express ,Silver,-1.0,115.0,ops83@carrier83.in
+CAR-384,BlueDart Logistics 84,Part Truckload (PTL),Silver,1.0,115.0,ops84@carrier84.in
+CAR-385,Apex Logistics 85  ,Air Cargo,Gold,1.0,115.0,ops85@carrier85.in
+CAR-386,Gati Logistics 86,Heavy Trucking (FTL),,-1.0,-5.0,ops86@carrier86.in
+CAR-387,Swift Logistics 87,Part Truckload (Ptl),GOLD ,3.0,95%,ops87@carrier87.in
+CAR-388,Safexpress Logistics 88,  Hyperlocal Bike ,Gold,2.0,-5.0,ops88@carrier88.in
+CAR-389,Delhivery Logistics 89,Air Cargo,Gold,1.0,95%,ops89@carrier89.in
+CAR-390,Safexpress Logistics 90,Heavy Trucking (FTL),Platinum,3.0,115.0,ops90@carrier90.in
+CAR-391,BlueDart Logistics 91,Rail Freight,Gold,3.0,95%,ops91@carrier91.in
+CAR-392,Swift Logistics 92,Part Truckload (PTL),GOLD ,7.0,,ops92@carrier92.in
+CAR-393,Swift Logistics 93,Hyperlocal Bike,Silver,-1.0,,ops93@carrier93.in
+CAR-394,Delhivery Logistics 94,Surface Express,GOLD ,99.0,-5.0,ops94@carrier94.in
+CAR-395,TCI Logistics 95,Heavy Trucking (FTL),Gold,7.0,115.0,ops95@carrier95.in
+CAR-396,Apex Logistics 96,surface express  ,Gold,99.0,-5.0,ops96@carrier96.in
+CAR-397,BlueDart Logistics 97,Surface Express,GOLD ,,94.1,ops97@carrier97.in
+CAR-398,Delhivery Logistics 98,Hyperlocal Bike,,2.0,-5.0,ops98@carrier98.in
+CAR-399,Bluedart Logistics 99,Rail Freight,Spot,7.0,,none
+CAR-400,tci logistics 100,Rail Freight,,5.0,,ops100@carrier100.in
+CAR-401,Gati Logistics 101,Rail Freight,Gold,7.0,-5.0,ops101@carrier101.in
+CAR-402,vrl logistics 102,Surface Express,Silver,3.0,83.4,ops102@carrier102.in
+CAR-403,BlueDart Logistics 103,Part Truckload (Ptl),Platinum,3.0,95%,ops103@carrier103.in
+CAR-404,Swift Logistics 104,Surface Express,GOLD ,7.0,94.7,ops104@carrier104.in
+CAR-405,BlueDart Logistics 105,Hyperlocal Bike,Gold,1.0,-5.0,ops105@carrier105.in
+CAR-406,BlueDart Logistics 106,Rail Freight,Platinum,1.0,95%,ops106@carrier106.in
+CAR-407,BlueDart Logistics 107,PART TRUCKLOAD (PTL),GOLD ,-1.0,115.0,ops107@carrier107.in
+CAR-408,Apex Logistics 108,Surface Express,,1.0,86.8,ops108@carrier108.in
+CAR-409,Apex Logistics 109,  Air Cargo ,Platinum,-1.0,-5.0,ops109@carrier109.in
+CAR-410,delhivery logistics 110,Air Cargo,Silver,99.0,86.5,ops110@carrier110.in
+CAR-411,Swift Logistics 111,Rail Freight,Gold,7.0,95%,ops111@carrier111.in
+CAR-412,APEX LOGISTICS 112  ,Heavy Trucking (FTL),Gold,5.0,95%,ops112@carrier112.in
+CAR-413,Swift Logistics 113,Part Truckload (PTL),Silver,3.0,,ops113@carrier113.in
+CAR-414,Swift Logistics 114,Rail Freight,,3.0,,ops114@carrier114.in
+CAR-415,vrl logistics 115,Air Cargo,,,95%,ops115@carrier115.in
+CAR-416,Apex Logistics 116,Rail Freight,Spot,7.0,,ops116@carrier116.in
+CAR-417,Gati Logistics 117,Heavy Trucking (FTL),,5.0,,ops117@carrier117.in
+CAR-418,Delhivery Logistics 118,NULL,Gold,-1.0,-5.0,ops118@carrier118.in
+CAR-419,  Safexpress Logistics 119 ,Hyperlocal Bike,Platinum,-1.0,115.0,ops119@carrier119.in
+CAR-420,TCI Logistics 120,Part Truckload (PTL),Silver,3.0,,ops120@carrier120.in
+CAR-421,Safexpress Logistics 121,AIR CARGO,Gold,-1.0,95%,ops121@carrier121.in
+CAR-422,Vrl Logistics 122,Part Truckload (Ptl),,2.0,95.0,ops122@carrier122.in
+CAR-423,BlueDart Logistics 123,PART TRUCKLOAD (PTL),Spot,7.0,83.6,ops123@carrier123.in
+CAR-424,VRL Logistics 124,Surface Express,Platinum,5.0,115.0,ops124@carrier124.in
+CAR-425,Apex Logistics 125,Rail Freight,Platinum,-1.0,95%,
+CAR-426,Delhivery Logistics 126  ,Rail Freight,GOLD ,7.0,-5.0,ops126@carrier126.in
+CAR-427,VRL Logistics 127,Air Cargo,,7.0,96.5,ops127@carrier127.in
+CAR-428,  VRL Logistics 128 ,Air Cargo,Spot,7.0,,ops128@carrier128.in
+CAR-429,Swift Logistics 129,Hyperlocal Bike,Silver,3.0,-5.0,ops129@carrier129.in
+CAR-430,Apex Logistics 130,Rail Freight,Spot,3.0,-5.0,ops130@carrier130.in
+CAR-431,SWIFT LOGISTICS 131,Part Truckload (Ptl),Spot,3.0,97.0,ops131@carrier131.in
+CAR-432,Tci Logistics 132,Part Truckload (PTL),Spot,2.0,,ops132@carrier132.in
+CAR-433,Delhivery Logistics 133,HYPERLOCAL BIKE,Platinum,2.0,115.0,ops133@carrier133.in
+CAR-434,TCI Logistics 134,Rail Freight,,2.0,,ops134@carrier134.in
+CAR-435,Apex Logistics 135,Rail Freight  ,Platinum,-1.0,,none
+CAR-436,TCI Logistics 136  ,Surface Express,GOLD ,7.0,83.4,ops136@carrier136.in
+CAR-437,Delhivery Logistics 137,PART TRUCKLOAD (PTL),,3.0,,ops137@carrier137.in
+CAR-438,Swift Logistics 138,Hyperlocal Bike,Gold,3.0,115.0,invalid_email
+CAR-439,Gati Logistics 139,Air Cargo,Spot,99.0,95%,ops139@carrier139.in
+CAR-440,Gati Logistics 140,Part Truckload (PTL),Silver,7.0,95%,ops140@carrier140.in
+CAR-441,BlueDart Logistics 141,  Heavy Trucking (FTL) ,Silver,5.0,-5.0,ops141@carrier141.in
+CAR-442,TCI Logistics 142,Air Cargo,Spot,5.0,95%,invalid_email
+CAR-443,  BlueDart Logistics 143 ,Surface Express,GOLD ,5.0,95%,ops143@carrier143.in
+CAR-444,Delhivery Logistics 144,Part Truckload (PTL)  ,Gold,,90.5,ops144@carrier144.in
+CAR-445,Apex Logistics 145  ,Part Truckload (PTL),Gold,,92.7,ops145@carrier145.in
+CAR-446,BlueDart Logistics 146,Hyperlocal Bike,,-1.0,85.7,ops146@carrier146.in
+CAR-447,VRL Logistics 147,Hyperlocal Bike,Gold,7.0,-5.0,ops147@carrier147.in
+CAR-448,Delhivery Logistics 148,Part Truckload (PTL),Gold,1.0,-5.0,ops148@carrier148.in
+CAR-449,delhivery logistics 149  ,SURFACE EXPRESS,Gold,2.0,,ops149@carrier149.in
+CAR-450,VRL Logistics 150,HEAVY TRUCKING (FTL),GOLD ,1.0,,ops150@carrier150.in
+CAR-451,TCI Logistics 151,surface express,Platinum,,-5.0,ops151@carrier151.in
+CAR-452,Delhivery Logistics 152,Hyperlocal Bike,Spot,5.0,115.0,ops152@carrier152.in
+CAR-453,Swift Logistics 153,Air Cargo,Spot,,-5.0,ops153@carrier153.in
+CAR-454,Gati Logistics 154,Rail Freight,Platinum,3.0,,ops154@carrier154.in
+CAR-455,Swift Logistics 155,Surface Express  ,Gold,7.0,82.5,invalid_email
+CAR-456,Swift Logistics 156,Part Truckload (PTL)  ,Spot,3.0,84.2,ops156@carrier156.in
+CAR-457,VRL Logistics 157,Rail Freight,,99.0,115.0,ops157@carrier157.in
+CAR-458,Safexpress Logistics 158,Heavy Trucking (FTL),Silver,99.0,-5.0,
+CAR-459,TCI Logistics 159,Rail Freight,,5.0,-5.0,ops159@carrier159.in
+CAR-460,VRL Logistics 160,Heavy Trucking (FTL),GOLD ,,95%,ops160@carrier160.in
+CAR-461,VRL Logistics 161,Heavy Trucking (FTL),Spot,3.0,86.3,ops161@carrier161.in
+CAR-462,Apex Logistics 162,RAIL FREIGHT,,99.0,115.0,ops162@carrier162.in
+CAR-463,bluedart logistics 163,Rail Freight  ,GOLD ,3.0,,ops163@carrier163.in
+CAR-464,gati logistics 164,Air Cargo  ,GOLD ,7.0,95.2,ops164@carrier164.in
+CAR-465,Delhivery Logistics 165,Heavy Trucking (FTL),,7.0,95%,ops165@carrier165.in
+CAR-466,Gati Logistics 166,Hyperlocal Bike  ,Silver,99.0,95%,ops166@carrier166.in
+CAR-467,Safexpress Logistics 167,surface express,,5.0,115.0,ops167@carrier167.in
+CAR-468,VRL Logistics 168,Part Truckload (PTL),,7.0,95%,ops168@carrier168.in
+CAR-469,BlueDart Logistics 169,Air Cargo,Gold,7.0,95%,ops169@carrier169.in
+CAR-470,TCI Logistics 170,Part Truckload (PTL),Silver,-1.0,,ops170@carrier170.in
+CAR-471,Safexpress Logistics 171,Hyperlocal Bike,Spot,2.0,-5.0,invalid_email
+CAR-472,Safexpress Logistics 172,Heavy Trucking (FTL),Gold,,115.0,ops172@carrier172.in
+CAR-473,Apex Logistics 173,Hyperlocal Bike,Spot,3.0,115.0,ops173@carrier173.in
+CAR-474,N/A,rail freight,,7.0,94.2,ops174@carrier174.in
+CAR-303,Delhivery Logistics 3,Part Truckload (PTL),,2.0,95%,ops3@carrier3.in
+CAR-458,Safexpress Logistics 158,Heavy Trucking (FTL),Silver,99.0,-5.0,
+CAR-388,Safexpress Logistics 88,  Hyperlocal Bike ,Gold,2.0,-5.0,ops88@carrier88.in
+CAR-396,Apex Logistics 96,surface express  ,Gold,99.0,-5.0,ops96@carrier96.in
+CAR-444,Delhivery Logistics 144,Part Truckload (PTL)  ,Gold,,90.5,ops144@carrier144.in
+CAR-340,Safexpress Logistics 40,air cargo,Platinum,7.0,85.0,ops40@carrier40.in
