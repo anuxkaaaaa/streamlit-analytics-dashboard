@@ -1,4 +1,4 @@
- Data Cleaning and Transformation
+6  Data Cleaning and Transformation
 
 After completing the initial data exploration, data-quality issues were identified and handled using Microsoft SQL Server (SSMS).
 
