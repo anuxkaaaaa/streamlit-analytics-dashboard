@@ -137,11 +137,49 @@ group by
 scan_id,shipment_id,hub_id,scan_timestamp,scan_event_type,dwell_time_mins,delay_reason_code
 having count(*) > 1;
 
+ALTER TABLE hub_scan_telemetry
+ADD Dwell_Time_Status VARCHAR(100);
+
+UPDATE hub_scan_telemetry
+SET Dwell_Time_Status =
+    IIF(dwell_time_mins IS NULL, 'No Scan Record',
+    IIF(dwell_time_mins = 99999, 'Not Recorded',
+    IIF(dwell_time_mins < 0, 'Early Arrival',
+    IIF(dwell_time_mins = 0, 'On Time',
+    IIF(dwell_time_mins <= 60, 'Normal Dwell Time',
+    IIF(dwell_time_mins > 60, 'Delayed', 'Unknown'))))));
+
+
+ALTER TABLE hub_scan_telemetry
+ADD Scan_Date DATE,
+    Scan_Time TIME;
+
+UPDATE hub_scan_telemetry
+SET
+    Scan_Date = TRY_CONVERT(DATETIME2,Cleaned_Timestamp ),
+    Scan_Time = TRY_CONVERT(DATETIME2,Cleaned_Timestamp);
+
+alter table hub_scan_telemetry
+drop column Cleaned_Timestamp;
+
 select * from hub_scan_telemetry;
 
+alter table hub_scan_telemetry
+alter column Scan_Time Time(0);
+
+alter table hub_scan_telemetry
+drop column scan_timestamp;
 
 
+UPDATE hub_scan_telemetry
+SET scan_event_type = 'UNKNOWN'
+WHERE scan_event_type IS NULL;
 
+UPDATE hub_scan_telemetry
+SET delay_reason_code = 'NOT PROVIDED'
+WHERE delay_reason_code IS NULL;
 
+UPDATE hub_scan_telemetry
+SET delay_reason_code = UPPER(delay_reason_code);
 
-
+select * from hub_scan_telemetry;
