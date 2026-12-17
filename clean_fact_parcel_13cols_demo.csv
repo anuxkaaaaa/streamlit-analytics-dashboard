@@ -1,0 +1,100 @@
+﻿parcel_id,shipment_id,cargo_category,package_count,actual_weight_kg,volumetric_weight_kg,chargeable_weight_kg,is_insured,handling_code,billing_basis,volumetric_uplift_kg,weight_tier,risk_exposure_flag
+PCL-8000000,SHP-7069481,PHARMA COLD-BOX,5,45,56.02,56.02,No,FRAG,Volumetric Billed,11.02,Heavy (25-100 kg),High Risk - Uninsured
+PCL-8000001,SHP-7118665,DOCUMENTS,3,0.5,0.54,0.54,No,COLD,Volumetric Billed,0.04,Light (< 5 kg),High Risk - Uninsured
+PCL-8000002,SHP-7117859,ELECTRONICS,1,120,158.25,158.25,No,GEN,Volumetric Billed,38.25,Freight (> 100 kg),Standard Risk
+PCL-8000003,SHP-7117654,ELECTRONICS,10,45,54.37,54.37,No,FRAG,Volumetric Billed,9.37,Heavy (25-100 kg),High Risk - Uninsured
+PCL-8000004,SHP-7083758,APPAREL CARTON,1,3.5,2.85,3.5,Yes,FRAG,Actual Billed,0,Light (< 5 kg),High Risk - Insured
+PCL-8000005,SHP-7118037,PHARMA COLD-BOX,1,450,518.2,518.2,Yes,COLD,Volumetric Billed,68.2,Freight (> 100 kg),High Risk - Insured
+PCL-8000006,SHP-7126614,ELECTRONICS,5,0.5,0.56,0.56,No,COLD,Volumetric Billed,0.06,Light (< 5 kg),High Risk - Uninsured
+PCL-8000007,SHP-7022477,APPAREL CARTON,3,15.5,17.05,17.05,Yes,COLD,Volumetric Billed,1.55,Medium (5-25 kg),High Risk - Insured
+PCL-8000008,SHP-7028907,AUTO SPARES,10,1.2,1.57,1.57,Yes,FRAG,Volumetric Billed,0.37,Light (< 5 kg),High Risk - Insured
+PCL-8000009,SHP-7093026,PHARMA COLD-BOX,3,8,8.8,8.8,Yes,HAZ,Volumetric Billed,0.8,Medium (5-25 kg),High Risk - Insured
+PCL-8000010,SHP-7051222,AUTO SPARES,1,1.2,1.42,1.42,No,HAZ,Volumetric Billed,0.22,Light (< 5 kg),High Risk - Uninsured
+PCL-8000011,SHP-7007305,UNKNOWN,1,45,44.5,45,No,STANDARD,Actual Billed,0,Heavy (25-100 kg),Standard Risk
+PCL-8000012,SHP-7117993,AUTO SPARES,1,8,8.79,8.79,No,HAZ,Volumetric Billed,0.79,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000013,SHP-7003218,ELECTRONICS,1,15.5,17.05,17.05,Yes,STANDARD,Volumetric Billed,1.55,Medium (5-25 kg),Standard Risk
+PCL-8000014,SHP-7022114,HEAVY MACHINERY,1,1.2,1.17,1.2,Yes,COLD,Actual Billed,0,Light (< 5 kg),High Risk - Insured
+PCL-8000015,SHP-7096776,HEAVY MACHINERY,3,3.5,3.13,3.5,Yes,FRAG,Actual Billed,0,Light (< 5 kg),High Risk - Insured
+PCL-8000016,SHP-7109380,DOCUMENTS,1,1.2,1.52,1.52,No,COLD,Volumetric Billed,0.32,Light (< 5 kg),High Risk - Uninsured
+PCL-8000017,SHP-7065348,AUTO SPARES,5,3.5,4.3,4.3,Yes,STANDARD,Volumetric Billed,0.8,Light (< 5 kg),Standard Risk
+PCL-8000018,SHP-7097992,UNKNOWN,5,8,6.89,8,No,FRAG,Actual Billed,0,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000019,SHP-7089280,AUTO SPARES,1,1.2,1.66,1.66,Yes,HAZ,Volumetric Billed,0.46,Light (< 5 kg),High Risk - Insured
+PCL-8000020,SHP-7080727,ELECTRONICS,1,3.5,3.16,3.5,No,COLD,Actual Billed,0,Light (< 5 kg),High Risk - Uninsured
+PCL-8000021,SHP-7054995,AUTO SPARES,1,8,8.79,8.79,No,GEN,Volumetric Billed,0.79,Medium (5-25 kg),Standard Risk
+PCL-8000022,SHP-7088600,UNKNOWN,1,3.5,3.45,3.5,Yes,COLD,Actual Billed,0,Light (< 5 kg),High Risk - Insured
+PCL-8000023,SHP-7060357,DOCUMENTS,25,120,151.41,151.41,Yes,FRAG,Volumetric Billed,31.41,Freight (> 100 kg),High Risk - Insured
+PCL-8000024,SHP-7078037,DOCUMENTS,1,0.5,0.64,0.64,Yes,COLD,Volumetric Billed,0.14,Light (< 5 kg),High Risk - Insured
+PCL-8000025,SHP-7102453,UNKNOWN,1,8,6.6,8,No,COLD,Actual Billed,0,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000026,SHP-7140931,UNKNOWN,2,45,42.95,45,Yes,COLD,Actual Billed,0,Heavy (25-100 kg),High Risk - Insured
+PCL-8000027,SHP-7079412,PHARMA COLD-BOX,1,15.5,12.82,15.5,Yes,HAZ,Actual Billed,0,Medium (5-25 kg),High Risk - Insured
+PCL-8000028,SHP-7122047,AUTO SPARES,1,3.5,3.1,3.5,No,COLD,Actual Billed,0,Light (< 5 kg),High Risk - Uninsured
+PCL-8000029,SHP-7097784,APPAREL CARTON,10,120,117.64,120,Yes,COLD,Actual Billed,0,Freight (> 100 kg),High Risk - Insured
+PCL-8000030,SHP-7040304,HEAVY MACHINERY,3,15.5,17.06,17.06,Yes,HAZ,Volumetric Billed,1.56,Medium (5-25 kg),High Risk - Insured
+PCL-8000031,SHP-7055911,UNKNOWN,10,15.5,17.07,17.07,Yes,COLD,Volumetric Billed,1.57,Medium (5-25 kg),High Risk - Insured
+PCL-8000032,SHP-7107489,AUTO SPARES,25,3.5,3.02,3.5,No,FRAG,Actual Billed,0,Light (< 5 kg),High Risk - Uninsured
+PCL-8000033,SHP-7004116,AUTO SPARES,10,15.5,15.15,15.5,No,HAZ,Actual Billed,0,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000034,SHP-7109685,UNKNOWN,1,3.5,4.07,4.07,Yes,GEN,Volumetric Billed,0.57,Light (< 5 kg),Standard Risk
+PCL-8000035,SHP-7108299,APPAREL CARTON,1,15.5,13.95,15.5,Yes,COLD,Actual Billed,0,Medium (5-25 kg),High Risk - Insured
+PCL-8000036,SHP-7078806,PHARMA COLD-BOX,5,450,598.42,598.42,Yes,STANDARD,Volumetric Billed,148.42,Freight (> 100 kg),Standard Risk
+PCL-8000037,SHP-7028357,ELECTRONICS,25,15.5,17.05,17.05,No,STANDARD,Volumetric Billed,1.55,Medium (5-25 kg),Standard Risk
+PCL-8000038,SHP-7031005,PHARMA COLD-BOX,10,8,8.8,8.8,Yes,COLD,Volumetric Billed,0.8,Medium (5-25 kg),High Risk - Insured
+PCL-8000039,SHP-7093167,UNKNOWN,25,8,6.73,8,Yes,HAZ,Actual Billed,0,Medium (5-25 kg),High Risk - Insured
+PCL-8000040,SHP-7037271,UNKNOWN,5,3.5,3.46,3.5,No,STANDARD,Actual Billed,0,Light (< 5 kg),Standard Risk
+PCL-8000041,SHP-7044036,ELECTRONICS,5,15.5,21.64,21.64,No,COLD,Volumetric Billed,6.14,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000042,SHP-7101004,ELECTRONICS,1,1.2,1.19,1.2,Yes,COLD,Actual Billed,0,Light (< 5 kg),High Risk - Insured
+PCL-8000043,SHP-7112161,AUTO SPARES,2,0.5,0.51,0.51,No,FRAG,Volumetric Billed,0.01,Light (< 5 kg),High Risk - Uninsured
+PCL-8000044,SHP-7029404,DOCUMENTS,1,8,7.75,8,No,FRAG,Actual Billed,0,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000045,SHP-7007884,APPAREL CARTON,5,15.5,17.05,17.05,Yes,COLD,Volumetric Billed,1.55,Medium (5-25 kg),High Risk - Insured
+PCL-8000046,SHP-7032193,FRAGILE GLASS,1,1.2,1.57,1.57,No,COLD,Volumetric Billed,0.37,Light (< 5 kg),High Risk - Uninsured
+PCL-8000047,SHP-7099304,AUTO SPARES,1,8,8.79,8.79,No,HAZ,Volumetric Billed,0.79,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000048,SHP-7065866,PHARMA COLD-BOX,1,8,8.8,8.8,No,HAZ,Volumetric Billed,0.8,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000049,SHP-7090162,FRAGILE GLASS,1,120,96.67,120,No,FRAG,Actual Billed,0,Freight (> 100 kg),High Risk - Uninsured
+PCL-8000050,SHP-7047699,ELECTRONICS,1,15.5,17.05,17.05,Yes,COLD,Volumetric Billed,1.55,Medium (5-25 kg),High Risk - Insured
+PCL-8000051,SHP-7123036,UNKNOWN,2,0.5,0.62,0.62,Yes,FRAG,Volumetric Billed,0.12,Light (< 5 kg),High Risk - Insured
+PCL-8000052,SHP-7077369,AUTO SPARES,1,8,8.42,8.42,No,STANDARD,Volumetric Billed,0.42,Medium (5-25 kg),Standard Risk
+PCL-8000053,SHP-7130545,PHARMA COLD-BOX,25,8,8.8,8.8,No,COLD,Volumetric Billed,0.8,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000054,SHP-7072481,PHARMA COLD-BOX,1,8,8.8,8.8,No,GEN,Volumetric Billed,0.8,Medium (5-25 kg),Standard Risk
+PCL-8000055,SHP-7001337,ELECTRONICS,5,45,60.43,60.43,Yes,COLD,Volumetric Billed,15.43,Heavy (25-100 kg),High Risk - Insured
+PCL-8000056,SHP-7058765,UNKNOWN,5,15.5,17.07,17.07,No,COLD,Volumetric Billed,1.57,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000057,SHP-7098312,UNKNOWN,10,15.5,17.07,17.07,No,COLD,Volumetric Billed,1.57,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000058,SHP-7086984,AUTO SPARES,2,3.5,3.45,3.5,No,FRAG,Actual Billed,0,Light (< 5 kg),High Risk - Uninsured
+PCL-8000059,SHP-7109003,FMCG PALLET,2,0.5,0.64,0.64,No,COLD,Volumetric Billed,0.14,Light (< 5 kg),High Risk - Uninsured
+PCL-8000060,SHP-7067967,UNKNOWN,1,0.5,0.52,0.52,No,COLD,Volumetric Billed,0.02,Light (< 5 kg),High Risk - Uninsured
+PCL-8000061,SHP-7053004,FMCG PALLET,1,120,166.74,166.74,No,FRAG,Volumetric Billed,46.74,Freight (> 100 kg),High Risk - Uninsured
+PCL-8000062,SHP-7006073,AUTO SPARES,10,8,7.87,8,Yes,COLD,Actual Billed,0,Medium (5-25 kg),High Risk - Insured
+PCL-8000063,SHP-7121124,FRAGILE GLASS,2,450,580.88,580.88,Yes,COLD,Volumetric Billed,130.88,Freight (> 100 kg),High Risk - Insured
+PCL-8000064,SHP-7081869,AUTO SPARES,1,8,8.79,8.79,No,COLD,Volumetric Billed,0.79,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000065,SHP-7114392,AUTO SPARES,3,3.5,3.16,3.5,Yes,GEN,Actual Billed,0,Light (< 5 kg),Standard Risk
+PCL-8000066,SHP-7132593,UNKNOWN,3,120,100.8,120,Yes,FRAG,Actual Billed,0,Freight (> 100 kg),High Risk - Insured
+PCL-8000067,SHP-7127768,DOCUMENTS,1,1.2,1.09,1.2,Yes,COLD,Actual Billed,0,Light (< 5 kg),High Risk - Insured
+PCL-8000068,SHP-7012502,ELECTRONICS,3,8,9.12,9.12,Yes,HAZ,Volumetric Billed,1.12,Medium (5-25 kg),High Risk - Insured
+PCL-8000069,SHP-7039049,PHARMA COLD-BOX,1,3.5,3.78,3.78,Yes,HAZ,Volumetric Billed,0.28,Light (< 5 kg),High Risk - Insured
+PCL-8000070,SHP-7123566,ELECTRONICS,2,15.5,17.05,17.05,No,COLD,Volumetric Billed,1.55,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000071,SHP-7105080,DOCUMENTS,1,15.5,17.05,17.05,No,GEN,Volumetric Billed,1.55,Medium (5-25 kg),Standard Risk
+PCL-8000072,SHP-7039256,FRAGILE GLASS,25,8,8.85,8.85,Yes,COLD,Volumetric Billed,0.85,Medium (5-25 kg),High Risk - Insured
+PCL-8000073,SHP-7050079,FRAGILE GLASS,1,120,122.57,122.57,No,HAZ,Volumetric Billed,2.57,Freight (> 100 kg),High Risk - Uninsured
+PCL-8000074,SHP-7136365,FRAGILE GLASS,1,3.5,4.77,4.77,Yes,FRAG,Volumetric Billed,1.27,Light (< 5 kg),High Risk - Insured
+PCL-8000075,SHP-7022931,ELECTRONICS,1,3.5,4.75,4.75,Yes,FRAG,Volumetric Billed,1.25,Light (< 5 kg),High Risk - Insured
+PCL-8000076,SHP-7125581,AUTO SPARES,1,1.2,1.64,1.64,No,COLD,Volumetric Billed,0.44,Light (< 5 kg),High Risk - Uninsured
+PCL-8000077,SHP-7024424,AUTO SPARES,3,120,155.85,155.85,No,FRAG,Volumetric Billed,35.85,Freight (> 100 kg),High Risk - Uninsured
+PCL-8000078,SHP-7141968,AUTO SPARES,5,0.5,0.46,0.5,No,HAZ,Actual Billed,0,Light (< 5 kg),High Risk - Uninsured
+PCL-8000079,SHP-7123279,DOCUMENTS,5,15.5,17.05,17.05,Yes,COLD,Volumetric Billed,1.55,Medium (5-25 kg),High Risk - Insured
+PCL-8000080,SHP-7025333,ELECTRONICS,1,15.5,15.89,15.89,Yes,STANDARD,Volumetric Billed,0.39,Medium (5-25 kg),Standard Risk
+PCL-8000081,SHP-7121930,FRAGILE GLASS,1,8,8.85,8.85,No,HAZ,Volumetric Billed,0.85,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000082,SHP-7064282,FRAGILE GLASS,5,8,8.85,8.85,No,COLD,Volumetric Billed,0.85,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000083,SHP-7082198,FRAGILE GLASS,1,8,8.85,8.85,Yes,FRAG,Volumetric Billed,0.85,Medium (5-25 kg),High Risk - Insured
+PCL-8000084,SHP-7128333,FMCG PALLET,25,15.5,17.01,17.01,No,COLD,Volumetric Billed,1.51,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000085,SHP-7101894,DOCUMENTS,10,15.5,17.05,17.05,No,HAZ,Volumetric Billed,1.55,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000086,SHP-7078978,AUTO SPARES,1,1.2,1.43,1.43,Yes,HAZ,Volumetric Billed,0.23,Light (< 5 kg),High Risk - Insured
+PCL-8000087,SHP-7012549,ELECTRONICS,5,120,136.28,136.28,No,FRAG,Volumetric Billed,16.28,Freight (> 100 kg),High Risk - Uninsured
+PCL-8000088,SHP-7136180,DOCUMENTS,1,450,385.57,450,No,FRAG,Actual Billed,0,Freight (> 100 kg),High Risk - Uninsured
+PCL-8000089,SHP-7103140,FRAGILE GLASS,3,8,8.85,8.85,No,FRAG,Volumetric Billed,0.85,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000090,SHP-7107048,PHARMA COLD-BOX,3,8,8.8,8.8,Yes,FRAG,Volumetric Billed,0.8,Medium (5-25 kg),High Risk - Insured
+PCL-8000091,SHP-7103289,FRAGILE GLASS,5,8,8.85,8.85,Yes,COLD,Volumetric Billed,0.85,Medium (5-25 kg),High Risk - Insured
+PCL-8000092,SHP-7130934,HEAVY MACHINERY,1,15.5,17.06,17.06,Yes,STANDARD,Volumetric Billed,1.56,Medium (5-25 kg),Standard Risk
+PCL-8000093,SHP-7108680,AUTO SPARES,25,15.5,21.48,21.48,No,FRAG,Volumetric Billed,5.98,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000094,SHP-7051358,UNKNOWN,5,15.5,17.07,17.07,No,FRAG,Volumetric Billed,1.57,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000095,SHP-7112674,DOCUMENTS,1,15.5,17.05,17.05,Yes,COLD,Volumetric Billed,1.55,Medium (5-25 kg),High Risk - Insured
+PCL-8000096,SHP-7025310,DOCUMENTS,1,15.5,12.88,15.5,No,COLD,Actual Billed,0,Medium (5-25 kg),High Risk - Uninsured
+PCL-8000097,SHP-7088732,UNKNOWN,5,3.5,4.38,4.38,No,STANDARD,Volumetric Billed,0.88,Light (< 5 kg),Standard Risk
+PCL-8000098,SHP-7018405,ELECTRONICS,1,450,463.51,463.51,No,COLD,Volumetric Billed,13.51,Freight (> 100 kg),High Risk - Uninsured
