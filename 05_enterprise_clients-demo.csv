@@ -1,0 +1,100 @@
+﻿client_id,company_name,industry_vertical,account_tier,hq_city,credit_limit_inr,onboarding_date,account_status
+CLNT-100000,Metro Retail 0,FMCG,SMB,Guwahati,3148887.26,25-07-2022,Suspended
+CLNT-100001,Bharat Tech 1,Agri-Business,Enterprise,Kolkata,1836663.83,01-05-2022,Active
+CLNT-100002,Star Foods 2,Pharmaceuticals,Enterprise,Pune,3983053.81,05-02-2023,Active
+CLNT-100003,Global Foods 3,,SMB,Mumbai,3230223.91,20-02-2025,Active
+CLNT-100004,Zenith Motors 4,Industrial Machinery,Enterprise,Nagpur,2235661.95,17-04-2024,Inactive
+CLNT-100005,Nova Pharma 5,Automotive,Mid-Market,Delhi,239161.38,14-04-2018,Suspended
+CLNT-100006,Bharat Exports 6,Electronics,Mid-Market,Kolkata,1835174.11,18-12-2018,Active
+CLNT-100007,Nova Motors 7,Automotive,Mid-Market,Chennai,3253427.67,09-07-2023,Active
+CLNT-100008,Star Retail 8,Pharmaceuticals,Mid-Market,Surat,3437831.41,08-01-2023,Active
+CLNT-100009,Global Foods 9,Apparel & Retail,,,4742416.24,03-02-2020,Active
+CLNT-100010,Bharat Industries 10,Industrial Machinery,,Ahmedabad,1597112.86,20-11-2019,Active
+CLNT-100011,Omni Tech 11,Industrial Machinery,Startup,Nagpur,1379546.54,23-08-2021,
+CLNT-100012,Bharat Traders 12,Pharmaceuticals,,Coimbatore,1276392.66,12-03-2022,Churned
+CLNT-100013,Zenith Exports 13,Pharmaceuticals,Enterprise,Surat,3095347.91,27-07-2022,Suspended
+CLNT-100014,Global Traders 14,Automotive,,Bengaluru,612588.53,14-08-2024,Suspended
+CLNT-100015,Metro Retail 15,Electronics,SMB,Kolkata,2275860.31,07-03-2022,
+CLNT-100016,Global Exports 16,Industrial Machinery,Mid-Market,Jaipur,707705.03,07-01-2020,Churned
+CLNT-100017,Metro Tech 17,Agri-Business,Mid-Market,Delhi,4051227.1,,Active
+CLNT-100018,Global Retail 18,E-Commerce,Startup,Delhi,4205553.38,26-11-2023,Active
+CLNT-100019,Nova Motors 19,Agri-Business,,Hyderabad,2273400.47,27-05-2023,Suspended
+CLNT-100020,Prime Motors 20,E-Commerce,SMB,Lucknow,,23-06-2019,Active
+CLNT-100021,Bharat Traders 21,,SMB,Pune,3836188.66,23-03-2025,Inactive
+CLNT-100022,Metro Tech 22,Automotive,SMB,Lucknow,505691.45,11-10-2023,Inactive
+CLNT-100023,Nova Traders 23,Industrial Machinery,SMB,Jaipur,3097424.29,14-10-2018,Churned
+CLNT-100024,Nova Exports 24,FMCG,Mid-Market,Mumbai,1277813.23,23-08-2022,Inactive
+CLNT-100025,Prime Traders 25,Automotive,Enterprise,Mumbai,4565430.25,13-01-2023,Churned
+CLNT-100026,Prime Motors 26,FMCG,Enterprise,Mumbai,3675179.18,29-06-2020,Inactive
+CLNT-100027,Metro Exports 27,Agri-Business,SMB,Delhi,330735.28,15-09-2019,Inactive
+CLNT-100028,Metro Tech 28,Agri-Business,Mid-Market,Delhi,3632378.33,30-06-2023,Active
+CLNT-100029,Prime Motors 29,Agri-Business,SMB,Lucknow,1724902.13,14-01-2021,Active
+CLNT-100030,Bharat Exports 30,Electronics,Enterprise,Indore,3285052.24,22-01-2024,Suspended
+CLNT-100031,Metro Foods 31,FMCG,Enterprise,Mumbai,3656965.07,10-03-2018,
+CLNT-100032,Zenith Retail 32,E-Commerce,Enterprise,Ahmedabad,3748586.31,10-04-2025,Suspended
+CLNT-100033,Omni Retail 33,Industrial Machinery,SMB,Delhi,668827.73,19-01-2020,Active
+CLNT-100034,Omni Motors 34,Apparel & Retail,Enterprise,Lucknow,2641327.5,20-07-2022,Inactive
+CLNT-100035,Star Traders 35,Industrial Machinery,,Nagpur,1064197.71,18-12-2023,Active
+CLNT-100036,Zenith Exports 36,E-Commerce,SMB,Mumbai,2438793.84,02-09-2024,Suspended
+CLNT-100037,Nova Pharma 37,Apparel & Retail,,Guwahati,3993993.65,28-07-2021,Active
+CLNT-100038,Bharat Tech 38,Automotive,SMB,Indore,826291.69,30-08-2025,Churned
+CLNT-100039,Zenith Motors 39,Apparel & Retail,,Delhi,1130714.63,21-05-2021,Inactive
+CLNT-100040,Metro Traders 40,Apparel & Retail,Mid-Market,Lucknow,1175977.2,26-08-2019,Churned
+CLNT-100041,Zenith Motors 41,Agri-Business,Startup,Coimbatore,753489.65,15-01-2025,Active
+CLNT-100042,Prime Retail 42,Pharmaceuticals,Mid-Market,Indore,1768000.6,01-03-2024,Active
+CLNT-100043,Omni Industries 43,Electronics,SMB,Hyderabad,4446835.25,05-09-2018,Suspended
+CLNT-100044,Nova Foods 44,Pharmaceuticals,Enterprise,Chennai,2882238.08,11-02-2019,
+CLNT-100045,Zenith Motors 45,FMCG,,Guwahati,4929538.25,17-12-2020,Inactive
+CLNT-100046,Star Industries 46,,Mid-Market,Indore,1758082.84,09-11-2020,Active
+CLNT-100047,Star Industries 47,Pharmaceuticals,Enterprise,Mumbai,1234705.65,03-04-2018,Active
+CLNT-100048,Zenith Industries 48,Electronics,Startup,Guwahati,1987615.62,19-08-2020,Active
+CLNT-100049,Metro Tech 49,Electronics,,Kolkata,4855713.98,07-11-2018,Active
+CLNT-100050,Metro Foods 50,Pharmaceuticals,Mid-Market,Hyderabad,,,Active
+CLNT-100051,Star Foods 51,E-Commerce,Startup,Nagpur,762864.2,22-03-2018,Active
+CLNT-100052,Nova Traders 52,FMCG,Startup,Hyderabad,3235596.96,22-03-2022,Suspended
+CLNT-100053,Bharat Industries 53,E-Commerce,Mid-Market,Jaipur,663883.25,03-02-2019,Active
+CLNT-100054,Prime Traders 54,FMCG,SMB,Bengaluru,1590976.73,27-07-2021,Active
+CLNT-100055,Global Pharma 55,FMCG,SMB,Mumbai,2686515,29-03-2024,Inactive
+CLNT-100056,Metro Foods 56,Industrial Machinery,Enterprise,Mumbai,136734.23,05-12-2022,Active
+CLNT-100057,Star Tech 57,FMCG,SMB,Hyderabad,4778810.3,18-05-2023,Active
+CLNT-100058,Prime Foods 58,FMCG,,Guwahati,2451422.19,04-06-2025,Active
+CLNT-100059,Bharat Industries 59,Pharmaceuticals,Startup,Hyderabad,1970760.28,26-01-2024,Active
+CLNT-100060,Metro Pharma 60,E-Commerce,,Chennai,3320995.63,12-05-2020,
+CLNT-100061,Metro Pharma 61,E-Commerce,Mid-Market,Bengaluru,2440346.66,31-01-2022,Churned
+CLNT-100062,Nova Tech 62,Agri-Business,Startup,Delhi,2190226.49,02-12-2019,Suspended
+CLNT-100063,Metro Tech 63,Agri-Business,Enterprise,Delhi,1113913.57,27-07-2021,
+CLNT-100064,Metro Motors 64,Apparel & Retail,SMB,Mumbai,4583962.51,08-10-2023,Churned
+CLNT-100065,Zenith Foods 65,Pharmaceuticals,SMB,Mumbai,887423.34,26-03-2021,Suspended
+CLNT-100066,Global Motors 66,FMCG,Enterprise,Mumbai,781636.19,06-02-2021,Inactive
+CLNT-100067,Omni Industries 67,E-Commerce,Enterprise,Surat,4779014.69,05-12-2018,Active
+CLNT-100068,Metro Exports 68,,,Bengaluru,267821.96,25-04-2022,Active
+CLNT-100069,Star Motors 69,Industrial Machinery,Startup,Bengaluru,3621524.74,12-02-2021,Churned
+CLNT-100070,Omni Traders 70,Automotive,SMB,Chennai,4121153.68,29-06-2024,Active
+CLNT-100071,Metro Exports 71,E-Commerce,Enterprise,Hyderabad,1778882.13,30-06-2021,
+CLNT-100072,Omni Traders 72,,Startup,Pune,4816366.7,23-07-2022,Active
+CLNT-100073,Metro Retail 73,Automotive,Enterprise,Bengaluru,,26-02-2025,Active
+CLNT-100074,Zenith Traders 74,Electronics,Enterprise,Surat,2686173.03,29-06-2022,Active
+CLNT-100075,Metro Exports 75,Electronics,Enterprise,Guwahati,2962033.59,,Suspended
+CLNT-100076,Star Foods 76,Agri-Business,Enterprise,Bengaluru,1453699.59,30-05-2025,Inactive
+CLNT-100077,Prime Motors 77,Apparel & Retail,SMB,Delhi,4577686.79,15-05-2021,Churned
+CLNT-100078,Nova Retail 78,Agri-Business,,Mumbai,1284178.28,23-10-2020,Churned
+CLNT-100079,Metro Foods 79,,Startup,Pune,4162091.2,07-07-2021,Active
+CLNT-100080,Omni Foods 80,Apparel & Retail,Mid-Market,Pune,3415078.09,21-02-2025,Active
+CLNT-100081,Nova Pharma 81,FMCG,Startup,Chennai,1801971.37,14-08-2022,
+CLNT-100082,Bharat Pharma 82,Pharmaceuticals,SMB,,279648.33,05-10-2021,Active
+CLNT-100083,Global Tech 83,Pharmaceuticals,SMB,Bengaluru,4424735.45,13-05-2023,Churned
+CLNT-100084,Bharat Industries 84,E-Commerce,SMB,Kolkata,3912223.27,21-02-2019,Churned
+CLNT-100085,Metro Retail 85,Electronics,Mid-Market,Kolkata,4349586.96,27-01-2022,Churned
+CLNT-100086,Zenith Exports 86,Pharmaceuticals,SMB,,,14-12-2024,Active
+CLNT-100087,Nova Exports 87,,Startup,Guwahati,2235990.93,,Churned
+CLNT-100088,Omni Tech 88,Industrial Machinery,Enterprise,Pune,2276605.97,07-08-2021,Inactive
+CLNT-100089,Prime Tech 89,FMCG,Mid-Market,Delhi,2841778.61,03-07-2019,Active
+CLNT-100090,Nova Exports 90,Pharmaceuticals,Enterprise,Bengaluru,3690368.7,,Active
+CLNT-100091,Global Industries 91,FMCG,,Ahmedabad,4743725.21,25-11-2023,Active
+CLNT-100092,Star Motors 92,Agri-Business,Enterprise,Surat,656864.57,21-02-2025,Suspended
+CLNT-100093,Prime Industries 93,Industrial Machinery,Enterprise,Nagpur,,08-02-2023,Suspended
+CLNT-100094,Bharat Retail 94,Industrial Machinery,,Kolkata,660827.88,26-02-2025,Active
+CLNT-100095,Zenith Pharma 95,E-Commerce,Mid-Market,Indore,3689373.36,07-06-2019,
+CLNT-100096,Metro Tech 96,E-Commerce,Startup,Bengaluru,2225709.47,18-01-2019,
+CLNT-100097,Global Traders 97,Industrial Machinery,Mid-Market,Coimbatore,4788146.08,19-11-2018,Suspended
+CLNT-100098,Zenith Pharma 98,Industrial Machinery,Enterprise,Nagpur,3121812.14,25-10-2024,Suspended
